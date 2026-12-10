@@ -38,9 +38,6 @@ $topbar->el('span', ['class' => 'local-label'])->te('your workspace');
 
 $workspace = $shell->el('section', ['class' => 'workspace', 'aria-label' => 'Project workspace']);
 $sectionHead = $workspace->el('div', ['class' => 'section-head']);
-$sectionTitle = $sectionHead->el('div');
-$sectionTitle->el('h2')->te('Your projects');
-$sectionTitle->el('p', ['class' => 'section-subtitle'])->te('Hand-picked, just for you.');
 $sectionHead->el('span', ['class' => 'project-count'])->te(str_pad((string) count($projects), 2, '0', STR_PAD_LEFT) . ' PROJECTS');
 
 if ($message !== '') {

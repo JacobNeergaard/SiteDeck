@@ -23,6 +23,7 @@ $head->el('meta', ['charset' => 'utf-8']);
 $head->el('meta', ['name' => 'viewport', 'content' => 'width=device-width, initial-scale=1']);
 $head->el('meta', ['name' => 'theme-color', 'content' => '#f6f7f4']);
 $head->el('title')->te('SiteDeck · ' . $hostname);
+$head->el('link', ['rel' => 'icon', 'type' => 'image/svg+xml', 'href' => 'favicon.svg']);
 $head->el('link', ['rel' => 'stylesheet', 'href' => 'style.css']);
 $body = $html->el('body');
 $shell = $body->el('main', ['class' => 'shell']);
